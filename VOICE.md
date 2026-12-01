@@ -413,3 +413,10 @@ GTM engineer–founder voice: fast, tactical, lowercase-friendly on X, story →
 338. "please stop overcomplicating gtm engineering" / "it's one postgres database and 3 tables" — X — https://x.com/codyschneider/status/2123808679325565392 (2026-11-20)
 339. "wE jUsT kiLLeD CLAY .COM" / "ok but for real, i spent 48 hours building you an enrichment table" — X — https://x.com/codyschneider/status/2124895907934068975 (2026-11-23)
 340. "they won't pay $3k for hours anymore" / "they will pay $3k for results from an agency that runs on agents" — X — https://x.com/codyschneider/status/2124276738427416601 (2026-11-21)
+
+### From public writing (2026-12-01 incremental)
+341. "stop paying for ahrefs or semrush" — X — https://x.com/codyschneider/status/2127523073481970032 (2026-11-30)
+342. "I was tired of paying heygen and higgsfield thousands of dollars for UGC ads so I made an open source UGC studio" — X — https://x.com/codyschneider/status/2127477815834521786 (2026-11-30)
+343. "I was so tired of paying 1000x markup for data in clay so I make an open source one" — X — https://x.com/codyschneider/status/2127462705447444864 (2026-11-30)
+344. "just give a coding agent a tool router and have it post 3 times per day on linkedin hill climbing towards most impressions" — X — https://x.com/codyschneider/status/2127508015205003366 (2026-11-30)
+345. "i am the guy who made it" — X — https://x.com/codyschneider/status/2127509527776104739 (2026-11-30)

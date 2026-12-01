@@ -517,3 +517,9 @@ Operator opinions distilled from Cody’s labeled public interviews (Napier/Swel
 - Skill files are the new agency moat; agencies will not be paid for hours but for results from agent-run operations; client reporting and media-buying 'middle work' should be automated (X 2026-11-20/21).
 - GTM engineering is one postgres database with three tables (accounts, people, signals) filled by a morning cron job (X 2026-11-20).
 - Daily open-source 'kill the SaaS' drops: ad spy tool (vs Foreplay/Motion/Atria), waterfall enrichment (vs Clay), UGC avatar videos with Seedance 2.5 at about $4 each (vs HeyGen/Higgsfield); posts the Graphed CTA repeatedly in self-replies (X 2026-11-22/23).
+
+### From public writing (2026-12-01 incremental)
+- Keeps open-sourcing skill files that replace paid tools (AI SEO tool vs Ahrefs/Semrush, UGC studio vs HeyGen/Higgsfield, enrichment vs Clay) (X 2026-11-30, 12-01)
+- SaaS SEO for 2027: have AI research bottom-of-funnel keywords (x vs y, x alternative, best x for y) (X 2026-11-30)
+- Growth 101: try many things, measure, do more of what works (X 2026-11-30)
+- Graphed CTA posts repeated many times a day are one signal, not many
