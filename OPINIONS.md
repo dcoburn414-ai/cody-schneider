@@ -523,3 +523,9 @@ Operator opinions distilled from Cody’s labeled public interviews (Napier/Swel
 - SaaS SEO for 2027: have AI research bottom-of-funnel keywords (x vs y, x alternative, best x for y) (X 2026-11-30)
 - Growth 101: try many things, measure, do more of what works (X 2026-11-30)
 - Graphed CTA posts repeated many times a day are one signal, not many
+
+### From public writing (2026-12-08 incremental)
+- Simple split: GTM engineering is outbound with code (Clay popularized the term; the role sits in sales or revops and builds the outbound machine); marketing engineering is inbound with code (X 2026-12-01, https://x.com/codyschneider/status/2127764719935029279; body truncated in the fetch).
+- Keeps open-sourcing skill files that replace paid marketing tools: an open-source 'AI visibility' tool vs Profound ($20K/yr), an open-source 'pay as you go growth employee' vs Viktor, a Slack-based AI marketing agent, and a ~$9 one-shot ad skill in Claude Code (X 2026-12-01/02).
+- Graphed is positioned as intentionally agnostic, not a point tool: hand it your SOPs and it works toward them (X reply 2026-12-01, https://x.com/codyschneider/status/2127905559009804643).
+- Marketing Engineering Crash Course agenda for 2027: every agent needs live data, a tool router and cloud hosting; data pipeline Airbyte -> ClickHouse so the agent reads the warehouse, not the API; agencies that run on code can keep 70-80% margins instead of 20-30% (X 2026-12-02, https://x.com/codyschneider/status/2128189260218187842).

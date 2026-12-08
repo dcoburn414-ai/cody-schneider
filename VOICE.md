@@ -420,3 +420,8 @@ GTM engineer–founder voice: fast, tactical, lowercase-friendly on X, story →
 343. "I was so tired of paying 1000x markup for data in clay so I make an open source one" — X — https://x.com/codyschneider/status/2127462705447444864 (2026-11-30)
 344. "just give a coding agent a tool router and have it post 3 times per day on linkedin hill climbing towards most impressions" — X — https://x.com/codyschneider/status/2127508015205003366 (2026-11-30)
 345. "i am the guy who made it" — X — https://x.com/codyschneider/status/2127509527776104739 (2026-11-30)
+
+### From public writing (2026-12-08 incremental)
+346. "the simple version: gtm engineering is outbound with code, marketing engineering is inbound with code" — X — https://x.com/codyschneider/status/2127764719935029279 (2026-12-01)
+347. "stop paying try profound $20K per year for \"ai visibility\"" — X — https://x.com/codyschneider/status/2127779797157773592 (2026-12-01)
+348. "We're intentionally agnostic. We're not a point tool." — X (reply) — https://x.com/codyschneider/status/2127905559009804643 (2026-12-01)
